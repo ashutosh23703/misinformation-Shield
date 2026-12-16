@@ -1,0 +1,6 @@
+How to Run Locally and Test
+Start your backend API first: open a terminal and run uvicorn app:app --reload.
+
+Open a second, separate terminal window and run the website UI: streamlit run ui.py.
+
+Streamlit will automatically pop open a window in your web browser containing your interactive Misinformation Shield website.

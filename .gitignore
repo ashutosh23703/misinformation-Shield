@@ -1,0 +1,12 @@
+# Python virtual environments & bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Oversized dataset (>100 MB GitHub limit)
+misinformation_shield_data.csv
+
+# Local agent runtime files
+.github/modernize/
